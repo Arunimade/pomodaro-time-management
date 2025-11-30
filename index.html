@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Pomodoro Timer</h1>
+
+        <div class="modes">
+            <button class="mode-btn active" data-mode="pomodoro">Focus</button>
+            <button class="mode-btn" data-mode="short">Short</button>
+            <button class="mode-btn" data-mode="long">Long</button>
+            <button class="mode-btn" id="custom-btn">Custom</button>
+        </div>
+
+        <div class="timer"> 
+            <span id="minutes">25</span>:<span id="seconds">00</span>
+        </div>
+
+        <div class="progress-circle">
+            <svg>
+                <circle class="bg" cx="110" cy="110" r="105"></circle>
+                <circle class="progress" cx="110" cy="110" r="105"></circle>
+            </svg>
+        </div>
+
+        <div class="controls">
+            <button id="start-btn">START</button>
+            <button id="reset-btn">RESET</button>
+        </div>
+    </div>
+
+    <!-- Custom Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h3>Custom Time (minutes)</h3>
+            <input type="number" id="custom-min" min="1" max="240" value="25">
+            <div class="modal-btns">
+                <button id="apply">Apply</button>
+                <button id="cancel">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <audio id="bell" src="https://assets.mixkit.co/sfx/preview/mixkit-bell-notification-933.wav"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
